@@ -1,7 +1,7 @@
 version = 1
 SPDX-PackageName = "eventor"
-SPDX-PackageSupplier = "Weston Schmidt <weston_scmidt@alumni.purdue.edu>"
-SPDX-PackageDownloadLocation = "https://github.com/xmidt-org/eventor"
+SPDX-PackageSupplier = "Weston Schmidt <weston_schmidt@d73.dev>"
+SPDX-PackageDownloadLocation = "https://github.com/rdkcentral/eventor"
 
 [[annotations]]
 path = "CONTRIBUTING.md"
@@ -53,12 +53,6 @@ SPDX-License-Identifier = "Apache-2.0"
 
 [[annotations]]
 path = "README.md"
-precedence = "aggregate"
-SPDX-FileCopyrightText = "SPDX-FileCopyrightText: 2023 Comcast Cable Communications Management, LLC"
-SPDX-License-Identifier = "Apache-2.0"
-
-[[annotations]]
-path = ".whitesource"
 precedence = "aggregate"
 SPDX-FileCopyrightText = "SPDX-FileCopyrightText: 2023 Comcast Cable Communications Management, LLC"
 SPDX-License-Identifier = "Apache-2.0"

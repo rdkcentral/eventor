@@ -7,7 +7,7 @@ linters:
   # standard = errcheck, govet, ineffassign, staticcheck, unused
   default: standard
   enable:
-    # xmidt-org baseline
+    # baseline
     - bodyclose
     - dupl
     - errorlint
@@ -128,7 +128,7 @@ formatters:
       simplify: true
     goimports:
       local-prefixes:
-        - github.com/xmidt-org/eventor
+        - github.com/rdkcentral/eventor
   exclusions:
     generated: lax
     paths:
