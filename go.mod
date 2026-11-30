@@ -1,4 +1,4 @@
-module github.com/xmidt-org/eventor
+module github.com/rdkcentral/eventor
 
 go 1.21.0
 

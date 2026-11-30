@@ -1,11 +1,15 @@
 # eventor
 A simple library to make the observer pattern simpler to implement.
 
-[![Build Status](https://github.com/xmidt-org/eventor/actions/workflows/ci.yml/badge.svg)](https://github.com/xmidt-org/eventor/actions/workflows/ci.yml)
-[![codecov.io](https://codecov.io/gh/xmidt-org/eventor/branch/main/graph/badge.svg)](https://codecov.io/gh/xmidt-org/eventor)
-[![Apache V2 License](https://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/xmidt-org/eventor/blob/main/LICENSE)
-[![GitHub Release](https://img.shields.io/github/release/xmidt-org/eventor.svg)](https://github.com/xmidt-org/eventor/releases)
-[![GoDoc](https://pkg.go.dev/badge/github.com/xmidt-org/eventor)](https://pkg.go.dev/github.com/xmidt-org/eventor)
+[![Build Status](https://github.com/rdkcentral/eventor/actions/workflows/ci.yml/badge.svg)](https://github.com/rdkcentral/eventor/actions/workflows/ci.yml)
+[![Apache V2 License](https://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/rdkcentral/eventor/blob/main/LICENSE)
+[![GitHub Release](https://img.shields.io/github/release/rdkcentral/eventor.svg)](https://github.com/rdkcentral/eventor/releases)
+[![GoDoc](https://pkg.go.dev/badge/github.com/rdkcentral/eventor)](https://pkg.go.dev/github.com/rdkcentral/eventor)
+
+> [!NOTE]
+> This repository moved from [xmidt-org/eventor](https://github.com/xmidt-org/eventor).
+> The Go module path is now `github.com/rdkcentral/eventor`. To migrate, change
+> imports of `github.com/xmidt-org/eventor` to `github.com/rdkcentral/eventor`.
 
 ## Summary
 
@@ -16,7 +20,7 @@ ready to use.
 ## Install
 
 ```sh
-go get github.com/xmidt-org/eventor
+go get github.com/rdkcentral/eventor
 ```
 
 ## Usage
@@ -27,7 +31,7 @@ package main
 import (
 	"fmt"
 
-	"github.com/xmidt-org/eventor"
+	"github.com/rdkcentral/eventor"
 )
 
 // A listener can be any type; a func is the most common choice.
